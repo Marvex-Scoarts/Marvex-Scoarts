@@ -1,7 +1,7 @@
 Hi there, I'm JADINICE OBIANYISCOARTS
 
 
-Full-Stack Software Engineer | Python • JavaScript • React.js • Node.js
+Full-Stack Software Engineer | Python • JavaScript • React.js • Node.js • OpenCV • dlib • face_recognition • NumPy • Pandas
 
 Software Development MicroMasters (6 Certificates) • Harvard CS50W • GIIT Alumna
 Tech Educator & Community Leader (63,000+ Followers on Facebook)
