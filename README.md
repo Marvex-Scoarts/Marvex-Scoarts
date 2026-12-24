@@ -29,13 +29,19 @@ An automated, full-stack attendance management application powered by computer v
   Core Tech Stack
 
 • Languages: Python, JavaScript (ES6+), HTML5, CSS3, SQL
+
 • Frontend: React.js, Responsive UI Design
+
 • Backend & APIs: Node.js, Express.js, Django, RESTful Architecture
+
 • AI / Computer Vision: Python Face Recognition & Image Processing
+
 • Tools & Deployment: Git, GitHub, Render
 
   Connect & Explore
 
 • GitHub Portfolio: [https://github.com/Marvex-Scoarts]
+
 • Facebook Tech Community (63K+): [Follow My Tech Page](https://www.facebook.com/jadexartsacademy)
+
 • Email: jadiscoarts@gmail.com
