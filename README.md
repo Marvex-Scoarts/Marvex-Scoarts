@@ -44,4 +44,6 @@ An automated, full-stack attendance management application powered by computer v
 
 • Facebook Tech Community (63K+): [Follow My Tech Page](https://www.facebook.com/jadexartsacademy)
 
+• YouTube Channel: [https://www.youtube.com/@jadexartsacademy]
+
 • Email: jadiscoarts@gmail.com
