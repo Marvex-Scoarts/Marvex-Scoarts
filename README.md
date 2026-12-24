@@ -13,7 +13,7 @@ An automated, full-stack attendance management application powered by computer v
 
 • Live Application: Launch App on Render (https://face-recognition-attendance-system-1-80bz.onrender.com) (Kindly Note: Hosted on Render's free tier—please allow ~45 seconds for the server to wake up on initial load)
 
-• Source Code: [View Repository](https://github.com/Marvex-Scoarts/-Face-Recognition-Attendance-System)
+• Source Code: [View Repository](https://github.com/Marvex-Scoarts/Face-Recognition-Attendance-System)
 
 • Tech Stack: Python, OpenCV (Computer Vision / Facial Recognition)
 
