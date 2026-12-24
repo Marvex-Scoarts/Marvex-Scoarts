@@ -5,6 +5,7 @@ Full-Stack Software Engineer | Python • JavaScript • React.js • Node.js �
 
 Software Development MicroMasters (6 Certificates) • Harvard CS50W • GIIT Alumna
 Tech Educator & Community Leader (63,000+ Followers on Facebook)
+
 I am a full-stack software engineer based in Nigeria with 40+ public repositories focused on building scalable web applications, RESTful APIs, and computer vision solutions. Alongside completing a 6-course MicroMasters in Software Development, Harvard edX’s CS50 Web Programming with Python and JavaScript, and foundational training at GIIT, I also run an active tech community of over 63,000 followers—sharing coding tutorials and inspiring more young Africans and women to build in tech.
 
  Featured Project: Face Recognition Attendance System
