@@ -10,14 +10,19 @@ I am a full-stack software engineer based in Nigeria with 40+ public repositorie
  Featured Project: Face Recognition Attendance System
 
 An automated, full-stack attendance management application powered by computer vision and facial recognition to eliminate manual attendance errors and proxy sign-ins.
+
 • Live Application: Launch App on Render (https://face-recognition-attendance-system-1-80bz.onrender.com) (Kindly Note: Hosted on Render's free tier—please allow ~45 seconds for the server to wake up on initial load)
+
 • Source Code: [View Repository](https://github.com/Marvex-Scoarts/-Face-Recognition-Attendance-System)
+
 • Tech Stack: Python, OpenCV (Computer Vision / Facial Recognition)
 
   Verified Technical Credentials
 
 • MicroMasters Program in Software Development (Completed all 6 Verified Certificates)
+
 • HarvardX (edX) – CS50’s Web Programming with Python and JavaScript (Verified Certificate)
+
 • GIIT – Full Stack Web Development (Jan – Mar 2022)
 
   Core Tech Stack
